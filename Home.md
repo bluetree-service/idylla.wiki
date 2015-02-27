@@ -8,8 +8,9 @@
 * [Środowisko projektu]()
 * [Pomocne informacje]()
 
-### Aplikacja
+### Dokumentacja
 * [API]()
 * [Struktura]()
 * [Wymagania]()
 * [Instalacja]()
+* [Changelog]()
