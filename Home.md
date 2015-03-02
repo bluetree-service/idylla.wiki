@@ -29,3 +29,6 @@ Idylla jak i każdy dostępny dla niej moduł dostępne są jako pakiet bibliote
 ### Inne
 * [Licencja](https://github.com/chajr/idylla/blob/master/LICENSE)
 * [Autorzy](https://github.com/chajr/idylla/wiki/Autorzy)
+* [Bezpieczeństwo](http://threats.pl/bezpieczenstwo-aplikacji-internetowych)
+* [Bezpieczeństwo 2](http://sekurak.pl/jak-zwiekszyc-bezpieczenstwo-swojej-webaplikacji/)
+* [PHP Right Way](http://pl.phptherightway.com/)
