@@ -1,0 +1,1 @@
+## Czym są zdarzenia oraz ich lista
