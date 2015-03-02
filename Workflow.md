@@ -1,0 +1,1 @@
+## Jak wygląda praca przy Idylli
