@@ -1,0 +1,1 @@
+## Informacje na temat zmian w kolejnych wersjach
