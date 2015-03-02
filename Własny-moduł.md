@@ -1,0 +1,1 @@
+## Jak stworzyć moduł dla Idylli
