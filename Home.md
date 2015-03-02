@@ -5,27 +5,27 @@ Idylla jak i każdy dostępny dla niej moduł dostępne są jako pakiet bibliote
 ***
 
 ### Ważne informacje
-* [Założenia projektu]()
-* [Technologie]()
-* [Workflow]()
-* [Testy]()
-* [Środowisko projektu]()
-* [Pomocne informacje]()
+* [Założenia projektu](https://github.com/chajr/idylla/wiki/Z%C5%82o%C5%BCenia-projektu)
+* [Technologie](https://github.com/chajr/idylla/wiki/Technologie)
+* [Workflow](https://github.com/chajr/idylla/wiki/Workflow)
+* [Testy](https://github.com/chajr/idylla/wiki/Testy)
+* [Środowisko projektu](https://github.com/chajr/idylla/wiki/Środowisko-projek)
+* [Pomocne informacje](https://github.com/chajr/idylla/wiki/Pomocne-informacj)
 
 ***
 
 ### Dokumentacja
-* [API]()
-* [Events]()
-* [Struktura]()
-* [Wymagania]()
-* [Instalacja]()
-* [Changelog]()
+* [API](https://github.com/chajr/idylla/wiki/API)
+* [Events](https://github.com/chajr/idylla/wiki/Events)
+* [Struktura](https://github.com/chajr/idylla/wiki/Struktura)
+* [Wymagania](https://github.com/chajr/idylla/wiki/Wymagania)
+* [Instalacja](https://github.com/chajr/idylla/wiki/Instalacja)
+* [Changelog](https://github.com/chajr/idylla/wiki/Changelog)
 * [Demo]()
-* [Własny moduł]()
+* [Własny moduł](https://github.com/chajr/idylla/wiki/W%C5%82asny-modu%C5%82)
 
 ***
 
 ### Inne
 * [Licencja](https://github.com/chajr/idylla/blob/master/LICENSE)
-* [Autorzy]()
+* [Autorzy](https://github.com/chajr/idylla/wiki/Autorzy)
