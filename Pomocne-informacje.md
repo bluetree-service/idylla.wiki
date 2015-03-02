@@ -1,0 +1,1 @@
+## Pomocne informacje przy pracach mad Idyllą
