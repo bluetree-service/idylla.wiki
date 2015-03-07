@@ -93,3 +93,12 @@ Podczas instalacji zostawiamy wszystkie opcje wybrane domyslnie.
 Po zainstalowaniu w celu uruchomienia konsoli uruchamiamy program `Git Bash`.  
 Większość poleceń jest zgodnych z powłoką Bash, jednak w celu przejścia do innego katalogu musimy użyć poleceń DOS-owych. 
 [Git na systemie Windows](https://windows.github.com/)
+
+### Polecenia Bash
+* **ls -la** - listuje wszystkie dostępne pliki
+* **ls -lat** - listuje wszystkie dostępne pliki posortowane według czasu modyfikacji
+* **du -sh** - pokazuje zajętość całego katalogu
+* **du -sh * ** - pokazuje rozmiar poszczególnych plików i katalogów
+* **pwd** - aktualny katalog
+* **less {plik} | grep "wyrażenie regularne"** - szuka w wybranym pliku podanej wartości
+* **tail -f {nazwa pliku}** - pokazuje zmiany na żywo w podanym pliku
