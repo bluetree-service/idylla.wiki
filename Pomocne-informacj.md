@@ -64,6 +64,7 @@ Port: _9000_
 * **git revert {numer commita}** - tworzy nowego commita z cofnięciem zmian ze wskazanego commita
 * **git merge {nazwa gałęzi}** - dołączenie zmian ze wskazanej gałęzi
 * **git merge {nazwa remota}/{nazwa gałęzi}** - dołączenie zmian ze wskazanego remota i gałęzi
+* **git reset --merge ORIG_HEAD** - resetuje zmiany z ostatniego merg-a
 * **git rebase {nazwa gałęzi}** - dołączenie zmian ze wskazanej gałęzi z zachowaniem kolejności wprowadzania zmian
 * **git rebase {nazwa remota}/{nazwa gałęzi}** - dołączenie zmian ze wskazanego repozytorium i gałęzi z zachowaniem kolejności wprowadzania zmian
 * **git rebase --abort** - przerywa łączenie (możliwe, gdy wystąpią konflikty)
