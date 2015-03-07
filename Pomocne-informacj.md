@@ -98,7 +98,7 @@ Większość poleceń jest zgodnych z powłoką Bash, jednak w celu przejścia d
 * **ls -la** - listuje wszystkie dostępne pliki
 * **ls -lat** - listuje wszystkie dostępne pliki posortowane według czasu modyfikacji
 * **du -sh** - pokazuje zajętość całego katalogu
-* **du -sh \*** - pokazuje rozmiar poszczególnych plików i katalogów
+* **du -sh *** - pokazuje rozmiar poszczególnych plików i katalogów
 * **pwd** - aktualny katalog
 * **less {plik} | grep "wyrażenie regularne"** - szuka w wybranym pliku podanej wartości
 * **tail -f {nazwa pliku}** - pokazuje zmiany na żywo w podanym pliku
