@@ -45,7 +45,7 @@ Każdy _issue_ będzie przypisany do odpowiedniego _milestona_ oraz posiadał ze
 
 Opisuje listę zmian w między wersjami projektu, zapisane w osobnej części wiki [Changelog](https://github.com/bluetree-service/idylla/wiki/Changelog).  
 W pliku tym znajduje się obok wersji data jej wypuszczenia (dołączenie do gałęzi **master**), oraz opis zmian wraz z numerem odpowiadających im issue.  
-Przykład changeloga z biblioteki [class-kernel](https://github.com/chajr/class-kernel):
+Przykład changeloga z biblioteki [class-kernel](https://github.com/chajr/class-kernel/wiki/Change-log):
 ```
 ## 0.2.0 - 2014-10-22
 ### Added
