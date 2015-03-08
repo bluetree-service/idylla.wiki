@@ -21,7 +21,7 @@ Idylla jak i każdy dostępny dla niej moduł dostępne są jako pakiet bibliote
 * [Wymagania](https://github.com/bluetree-service/idylla/wiki/Wymagania)
 * [Instalacja](https://github.com/bluetree-service/idylla/wiki/Instalacja)
 * [Changelog](https://github.com/bluetree-service/idylla/wiki/Changelog)
-* [Demo]()
+* [Demo](http://demo.bluetree-service.pl)
 * [Własny moduł](https://github.com/bluetree-service/idylla/wiki/W%C5%82asny-modu%C5%82)
 
 ***
