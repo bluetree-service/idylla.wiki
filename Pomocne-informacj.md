@@ -98,7 +98,17 @@ Większość poleceń jest zgodnych z powłoką Bash, jednak w celu przejścia d
 * **ls -la** - listuje wszystkie dostępne pliki
 * **ls -lat** - listuje wszystkie dostępne pliki posortowane według czasu modyfikacji
 * **du -sh** - pokazuje zajętość całego katalogu
-* __du -sh *__ - pokazuje rozmiar poszczególnych plików i katalogów
+* **du -sh * ** - pokazuje rozmiar poszczególnych plików i katalogów
 * **pwd** - aktualny katalog
 * **less {plik} | grep "wyrażenie regularne"** - szuka w wybranym pliku podanej wartości
 * **tail -f {nazwa pliku}** - pokazuje zmiany na żywo w podanym pliku
+
+### Composer (windows)
+Aby mieć możliwość uruchamiania Composera (oraz innych skryptów php) z poziomu konsoli Bash w Windows, musimy wykonać następujące kroki:  
+1. Należy ściągnąć odpowiednią wersję PHP (5.5 minimum)
+2. Ustawić odpowiednią ścieżkę systemową, w tym celu po kolej wykonujemy kroki:  
+  * Klikamy `Właściwości` na ikonie `Mój komputer`
+  * Wybieramy `Zaawansowane`
+  * Następnie `Zmienne środowiskowe`
+  * Do zmiennej `Path` dopisz wartość `;/{sama litera dysku}/{katalog z plikiem php.exe}` np. `(;/d/php)`
+3. Ponownie uruchom konsolę GIT Bash
