@@ -105,7 +105,7 @@ Większość poleceń jest zgodnych z powłoką Bash, jednak w celu przejścia d
 
 ### Composer (windows)
 Aby mieć możliwość uruchamiania Composera (oraz innych skryptów php) z poziomu konsoli Bash w Windows, musimy wykonać następujące kroki:  
-1. Należy ściągnąć odpowiednią wersję [PHP](http://msysgit.github.io/) (5.5 minimum)
+1. Należy ściągnąć odpowiednią wersję [PHP](http://windows.php.net/download/) (5.5 minimum)
 2. Ustawić odpowiednią ścieżkę systemową, w tym celu po kolej wykonujemy kroki:  
   * Klikamy `Właściwości` na ikonie `Mój komputer`
   * Wybieramy `Zaawansowane`
