@@ -112,3 +112,5 @@ Aby mieć możliwość uruchamiania Composera (oraz innych skryptów php) z pozi
   * Następnie `Zmienne środowiskowe`
   * Do zmiennej `Path` dopisz wartość `;/{sama litera dysku}/{katalog z plikiem php.exe}` np. `(;/d/php)`
 3. Ponownie uruchom konsolę GIT Bash
+
+W przypadku błędu z plikiem **msvcr110.dll** należy zainstalować **Visual C++** dostępny po [tym linkiem](http://www.microsoft.com/en-us/download/details.aspx?id=30679)
