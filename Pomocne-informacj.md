@@ -102,6 +102,8 @@ Większość poleceń jest zgodnych z powłoką Bash, jednak w celu przejścia d
 * **pwd** - aktualny katalog
 * **less {plik} | grep "wyrażenie regularne"** - szuka w wybranym pliku podanej wartości
 * **tail -f {nazwa pliku}** - pokazuje zmiany na żywo w podanym pliku
+* **chmod 0755 {nazwa pliku/katalogu}** - zmiana praw dostępu
+* **ls | wc -l** - liczba plików w aktualnym katalogu
 
 ### Composer (windows)
 Aby mieć możliwość uruchamiania Composera (oraz innych skryptów php) z poziomu konsoli Bash w Windows, musimy wykonać następujące kroki:  
