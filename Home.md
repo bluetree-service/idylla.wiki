@@ -9,7 +9,7 @@ Idylla jak i każdy dostępny dla niej moduł dostępne są jako pakiet bibliote
 * [Technologie](https://github.com/bluetree-service/idylla/wiki/Technologie)
 * [Workflow](https://github.com/bluetree-service/idylla/wiki/Workflow)
 * [Testy](https://github.com/bluetree-service/idylla/wiki/Testy)
-* [Środowisko projektu](https://github.com/bluetree-service/idylla/wiki/Środowisko-projek)
+* [Środowisko projektu](https://github.com/bluetree-service/idylla/wiki/Środowisko-projektu)
 * [Pomocne informacje](https://github.com/bluetree-service/idylla/wiki/Pomocne-informacj)
 
 ***
