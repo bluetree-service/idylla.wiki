@@ -33,3 +33,4 @@ Idylla jak i każdy dostępny dla niej moduł dostępne są jako pakiet bibliote
 * [Bezpieczeństwo 2](http://sekurak.pl/jak-zwiekszyc-bezpieczenstwo-swojej-webaplikacji/)
 * [PHP Right Way](http://pl.phptherightway.com/)
 * [Przestrzenie Nazw](https://github.com/bluetree-service/idylla/wiki/Namespace)
+* [VirtualBox](https://github.com/bluetree-service/idylla/wiki/Virtualbox)
