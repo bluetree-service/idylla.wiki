@@ -42,6 +42,7 @@ Port: _9000_
 * **git checkout {nazwa gałęzi}** - przełącza na podaną gałąź
 * **git checkout -b {nazwa gałęzi}** - tworzy nową gałąź o podanej nazwie i automatycznie przełącza się na niego
 * **git checkout -b {nazwa gałęzi} {nazwa remota}/{nazwa gałęzi}** - tworzy nową gałąź o podanej nazwie, pobiera zmiany ze wskazanego repozytorium i gałęzi i automatycznie przełącza się na niego
+* **git checkout {nazwa pliku}** - cofa zmiany na podanym pliku
 * **git pull** - pobiera zmiany z aktualnej gałęzi
 * **git pull {nazwa gałęzi}** - pobiera zmiany z wybranej gałęzi
 * **git pull {nazwa remota} {nazwa gałęzi}** - pobiera zmiany z wybranej gałęzi wybranego zewnętrznego repozytorium
