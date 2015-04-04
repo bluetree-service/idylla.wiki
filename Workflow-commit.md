@@ -40,7 +40,7 @@ Added:      /jakas/sciezka/plik.txt
 [Genertator rozszerzonych commitów](http://adamiak.cz/en-GB/commit/)
 
 ### Commit z konsoli
-Po wykonaniu polecenia `git commit` w konsoli pojawi się edytor tekstowy z listą zmian. W celu edycji wciśnij klawisz `Insert`. Następnie należy wpisać wiadomość na temat celu commita (co zostało zmienione w systemie) oraz odkomentować ścieżki do plików (Wszystkie linie zaczynające się od znaku `#` są zakomentowane i nie pojawią się w wiadomości commita). Po zakończeniu edycji wciśnij przycisk `Esc`, a następnie wcisnąć po kolei klawisze `:wq` i zatwierdzić `enter`.  
+Po wykonaniu polecenia `git commit` w konsoli pojawi się edytor tekstowy z listą zmian. W celu edycji wciśnij klawisz `Insert`. Następnie należy wpisać wiadomość na temat celu commita (co zostało zmienione w systemie) oraz odkomentować ścieżki do plików (Wszystkie linie zaczynające się od znaku `#` są zakomentowane i nie pojawią się w wiadomości commita). Po zakończeniu edycji wciśnij przycisk `Esc`, a następnie wcisnąć po kolei klawisze `:wq` i zatwierdzić `enter`.  
 
 W zależności od konsoli, do modyfikowania i zapisu zmian w treści commita mogą służyć kombinacje klawiszy:
 Edycja obrazu, bez konieczności wciskania klawisza 'Insert'
@@ -48,3 +48,10 @@ Edycja obrazu, bez konieczności wciskania klawisza 'Insert'
 
 ### Commit z IDE
 W zależności od IDE dokonywanie commita może przybierać różne formy. Generalnie sprowadza się do wybrania odpowiednich plików/katalogów, wybrania z menu commit, wpisania opisu i zatwierdzenia commita.
+
+### Automatyczne sprawdzanie kodu
+Idylla ma wbudowany mechanizm służący do automatycznego sprawdzania kodu pod kątem zgodności z **PSR** podczas próby stworzenia nowego `commita`. Jednak aby móc skorzystać z tego narzędzia należy dokonać drobnej modyfikacji jednego z plików GIT-a.  
+Wejdź do katalogu `.git/hooks/` i zmień nazwę pliku `pre-commit-sample` na `pre-commit`. Z tego pliku usuń całą zawartość z wyjątkiem pierwszej linii (_#!/bin/sh_) i poniżej niej dodaj następujący fragment:  
+`CONFIG_FILE=./shell/phpcs_config ./shell/git/hooks/run_phpcs.sh`  
+
+Od teraz przy każdej próbie stworzenia nowego commita, zostanie uruchomiony skrypt który dokona analizy nowych/zmodyfikowanych plików php pod względem zgodności z PSR. Jeśli którykolwiek z plików będzie niepoprawny commit zostanie anulowany i nie będzie możliwości jego stworzenia dopóki plik nie zostanie poprawiony.
