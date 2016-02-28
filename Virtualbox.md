@@ -8,7 +8,7 @@ System Windows 7 uruchomiony na Ubuntu:
 
 Różne dystrybucje Linux
 * [Ubuntu](http://www.ubuntu.com/) - barzo popularna dystrybucja Linuxa
-* [Kubuntu]() - ubuntu z Kade GUI
+* [Kubuntu](kubuntu.org) - ubuntu z Kade GUI
 * [Debian](https://www.debian.org/) - na nim opartuy jesn Ubuntu
 * [CentOS](http://www.centos.org/) - bardzo popularna dystrybucja dla serwerów
 * [Archlinux](https://www.archlinux.org/) - Linux dla zaawansowanych
